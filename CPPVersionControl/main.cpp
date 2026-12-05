@@ -2,6 +2,7 @@
 
 int main() 
 {
-	std::cout << "Main function" << std::endl;
+	// Print some text
+	std::cout << "Welcome!" << std::endl;
 	return 0;
 }

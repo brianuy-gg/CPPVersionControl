@@ -7,7 +7,7 @@ static void greet()
 
 int main() 
 {
-	// Some changes to the main branch
+	// some changes to feature branch
 	greet();
 	return 0;
 }

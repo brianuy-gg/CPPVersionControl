@@ -1,8 +1,12 @@
 #include <iostream>
 
+static void greet() 
+{
+	std::cout << "Hello, World!" << std::endl;
+}
+
 int main() 
 {
-	// Print some text
-	std::cout << "Welcome!\n" << std::endl;
+	greet();
 	return 0;
 }

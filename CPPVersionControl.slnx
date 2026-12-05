@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CPPVersionControl/CPPVersionControl.vcxproj" />
+  <Project Path="CPPVersionControl/CPPVersionControl.vcxproj" Id="c94b9197-b2ad-4628-b9f6-8ccfc36fcf2d" />
 </Solution>
